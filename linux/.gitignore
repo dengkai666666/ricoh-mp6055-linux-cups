@@ -1,0 +1,9 @@
+# Secrets, credentials, runtime state, and OS-specific build output
+.env
+*.log
+.DS_Store
+__pycache__/
+node_modules/
+.venv/
+# Windows/local artifacts in the parent project
+../理光6055驱动,IP(1).zip
